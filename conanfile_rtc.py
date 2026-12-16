@@ -2,7 +2,7 @@ from conans import ConanFile
 
 class ConcurrentQueueConan(ConanFile):
     name = "concurrentqueue"
-    version = "1.0.3"
+    version = "1.0.5"
     url = "https://github.com/Esri/concurrentqueue/tree/runtimecore"
     license = "https://github.com/Esri/concurrentqueue/blob/runtimecore/LICENSE.md"
     description = (
